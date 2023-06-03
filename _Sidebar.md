@@ -1,4 +1,5 @@
 * Common
+  * Sequences
   * Roles
 * Enumerations
 * Constants
