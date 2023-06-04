@@ -1,7 +1,13 @@
 * Common
   * Sequences
   * Roles
-* Enumerations
-* Constants
-* Catalogs
-* Documents
+* Enumeration
+* Constant
+* Catalog
+  * Property
+* Documents Group
+  * Shared Properties
+  * Documents
+    * Document
+      * Properties
+        * Property
