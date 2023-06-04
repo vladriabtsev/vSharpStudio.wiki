@@ -15,3 +15,4 @@
         * Properties
           * Property
 * [Plugins](https://github.com/vladriabtsev/vSharpStudio/wiki/Plugins)
+* [Apps](https://github.com/vladriabtsev/vSharpStudio/wiki/Apps)
