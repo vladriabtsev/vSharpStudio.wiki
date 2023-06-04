@@ -16,3 +16,7 @@
           * Property
 * [Plugins](https://github.com/vladriabtsev/vSharpStudio/wiki/Plugins)
 * [Apps](https://github.com/vladriabtsev/vSharpStudio/wiki/Apps)
+  * [Solution](https://github.com/vladriabtsev/vSharpStudio/wiki/Solution)
+    * [Project](https://github.com/vladriabtsev/vSharpStudio/wiki/Project)
+      * [Generator](https://github.com/vladriabtsev/vSharpStudio/wiki/Generator)
+
