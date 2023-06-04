@@ -2,7 +2,9 @@
   * Sequences
   * Roles
 * Enumeration
-* Constant
+* Constants
+  * Group
+    * Constant
 * Catalog
   * Property
 * Documents Group
