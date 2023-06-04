@@ -1,3 +1,2 @@
-# Solution
-
-Solution is group of model projects with Visual Studio projects links.
+Solution is configuration group node of configuration projects. It contains plugin solution settings.
+ with Visual Studio projects settings.
