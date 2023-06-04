@@ -1,3 +1,1 @@
-# Project
-
-Configuration project is group of generators with plugin and generator selected.
+Project is configuration group node with Visual Studio project path. It contains generator configuration nodes with plugin, plugin generator, output path, and plugin parameters.
