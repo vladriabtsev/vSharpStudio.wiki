@@ -3,7 +3,7 @@
   * Roles
 * Enumeration
 * Constants
-  * Group
+  * Group of constants
     * Constant
 * Catalog
   * Property
