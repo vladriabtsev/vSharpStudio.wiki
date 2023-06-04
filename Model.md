@@ -1,1 +1,1 @@
-# Configuration Model
+**Model** is configuration node. It contains all business objects and their settings. 
