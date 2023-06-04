@@ -1,3 +1,3 @@
 # Solution
 
-Solution is group of Visual Studio projects links.
+Solution is group of model projects with Visual Studio projects links.
