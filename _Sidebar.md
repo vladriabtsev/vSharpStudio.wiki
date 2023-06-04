@@ -2,7 +2,7 @@
   * Sequences
   * Roles
 * Enumeration
-* [Constants](Constants.md)
+* [Constants](https://github.com/vladriabtsev/vSharpStudio/wiki/Constants)
   * Group
     * Constant
 * Catalog
