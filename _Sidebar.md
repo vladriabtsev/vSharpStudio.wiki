@@ -14,3 +14,4 @@
       * Document
         * Properties
           * Property
+* [Plugins](https://github.com/vladriabtsev/vSharpStudio/wiki/Plugins)
