@@ -1,3 +1,4 @@
+* [Model](https://github.com/vladriabtsev/vSharpStudio/wiki/Model)
 * Common
   * Sequences
   * Roles
