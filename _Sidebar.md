@@ -1,16 +1,16 @@
 * [Model](https://github.com/vladriabtsev/vSharpStudio/wiki/Model)
-* Common
-  * Sequences
-  * Roles
-* Enumeration
-* [Constants](https://github.com/vladriabtsev/vSharpStudio/wiki/Constants)
-  * Group
-    * Constant
-* Catalog
-  * Property
-* Documents Group
-  * Shared Properties
-  * Documents
-    * Document
-      * Properties
-        * Property
+  * Common
+    * Sequences
+    * Roles
+  * Enumeration
+  * [Constants](https://github.com/vladriabtsev/vSharpStudio/wiki/Constants)
+    * Group
+      * Constant
+  * Catalog
+    * Property
+  * Documents Group
+    * Shared Properties
+    * Documents
+      * Document
+        * Properties
+          * Property
