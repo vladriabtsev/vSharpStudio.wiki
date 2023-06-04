@@ -6,7 +6,7 @@
   * [Constants](https://github.com/vladriabtsev/vSharpStudio/wiki/Constants)
     * Group
       * Constant
-  * Catalog
+  * [Catalog](https://github.com/vladriabtsev/vSharpStudio/wiki/Catalog)
     * Property
   * Documents Group
     * Shared Properties
