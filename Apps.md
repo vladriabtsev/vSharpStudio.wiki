@@ -1,3 +1,3 @@
 # Applications
 
-Group of applications under development by using plugins for code generation
+Applications is group of Visual Studio solutions under development by using plugins for code generation
